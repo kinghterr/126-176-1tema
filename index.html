@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<title>CSS Margin</title>
+<style>
+#margin1-parent { width: 300px; border: 1px solid blue; }
+#margin1-child { height: 100px; border: 1px solid green; margin: 30px; }
+
+#margin2-parent { width: 300px; border: 1px dashed blue; padding: 10px; }
+#margin2-child1 { height: 100px; border: 1px solid green; margin: 20px; }
+#margin2-child2 { height: 50px; border: 1px solid red; margin: 10px; }
+
+#margin3-parent { width: 300px; border: 1px solid red; }
+#margin3-child { height: 100px; border: 1px solid green; margin-top: 10px; margin-right: 20px; margin-bottom: 30px; margin-left: 40px; }
+
+#margin4-parent { width: 300px; border: 1px solid red; }
+#margin4-child { height: 100px; border: 1px solid green; margin: 10px 20px 30px 40px; }
+
+#margin5-parent { width: 300px; border: 1px solid red; }
+#margin5-child { height: 100px; border: 1px solid green; margin: 40px 20px; }
+
+#margin6-parent { width: 300px; border: 1px solid red; }
+#margin6-child1 { width: 100px; height: 50px; background: orange; margin: 20px; display: inline-block; }
+#margin6-child2 { width: 50px; height: 100px; background: blue; margin: 20px; display: inline-block; }
+
+#margin7-parent { width: 300px; border: 1px solid red; }
+#margin7-child { height: 100px; border: 1px solid green; margin: 10px 20px 30px; }
+</style>
+</head>
+<body>
+
+<div id="margin1-parent"><div id="margin1-child"></div></div>
+<div id="margin2-parent"><div id="margin2-child1"><div id="margin2-child2"></div></div></div>
+<div id="margin3-parent"><div id="margin3-child"></div></div>
+<div id="margin4-parent"><div id="margin4-child"></div></div>
+<div id="margin5-parent"><div id="margin5-child"></div></div>
+<div id="margin6-parent"><div id="margin6-child1"></div><div id="margin6-child2"></div></div>
+<div id="margin7-parent"><div id="margin7-child"></div></div>
+
+</body>
+</html>
